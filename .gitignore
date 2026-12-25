@@ -1,8 +1,22 @@
+# Node / Vite
 node_modules/
 build/
 dist/
 coverage/
-.DS_Store
-*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.streamlit/
+
+# Environment & IDE
 .env*
 !.env.example
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
